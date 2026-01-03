@@ -1,0 +1,68 @@
+
+        .login-button {
+          background-color: #1877f2;
+          color: white;
+          font-family: arial;
+          font-weight: lighter;
+          border: none;
+          cursor: pointer;
+          height: 38px;
+          width: 320px;
+          border-radius: 20px;
+          font-size: medium;
+          transition: opacity 0.15s;
+        }
+        .login-button:hover {
+          opacity: 0.8;
+        }
+          .login-button:active {
+            opacity: 0.5;
+          }
+        
+        .create-button {
+          background-color: white;
+          color: #1877f2;
+          border-color: #1877f2;
+          border-radius: 20px;
+          height: 38px;
+          width: 320px;
+          cursor: pointer;
+          font-family: arial;
+          font-weight: lighter;
+          font-size: medium;
+          transition: opacity 0.15s backgroud-color 0.15s color 0.15s;
+        }
+        .create-button:hover {
+          background-color: #0f74f9;
+          color: white;
+        }
+        .create-button:active {
+          opacity: 0.5;
+        }
+        span {
+          color: #0f74f9;
+          font-family: arial;
+          font-weight: bold;
+          cursor: pointer;
+        }
+        p {
+          font-family: arial;
+          text-align: center;
+        }
+      h2 {
+        font-family: arial;
+        text-align: center;
+      }
+      img {
+        border-radius: 50%;
+        display: block;
+        margin: auto;
+
+      }
+      .New-button {
+        text-align: center;
+      }
+      .log-button {
+        text-align: center;
+      }
+      
